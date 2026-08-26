@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health-Life — Kalkulator diety</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <button id="menu-toggle" aria-label="Menu">☰</button>
+      <nav id="nav">
+        <button data-view="about" class="nav-btn active">
+          <span class="icon">A</span>
+          <span class="label" data-i18n="menu_about">O aplikacji</span>
+        </button>
+        <button data-view="calculator" class="nav-btn">
+          <span class="icon">C</span>
+          <span class="label" data-i18n="menu_calculator">Kalkulator</span>
+        </button>
+        <button data-view="wiki" class="nav-btn">
+          <span class="icon">W</span>
+          <span class="label" data-i18n="menu_wiki">Wiki</span>
+        </button>
+        <button data-view="diets" class="nav-btn">
+          <span class="icon">D</span>
+          <span class="label" data-i18n="menu_diets">Diety</span>
+        </button>
+        <button data-view="personas" class="nav-btn">
+          <span class="icon">P</span>
+          <span class="label" data-i18n="menu_personas">Osoby</span>
+        </button>
+        <button data-view="creator" class="nav-btn">
+          <span class="icon">C</span>
+          <span class="label" data-i18n="menu_creator">Twórca</span>
+        </button>
+        <button data-view="settings" class="nav-btn">
+          <span class="icon">S</span>
+          <span class="label" data-i18n="menu_settings">Ustawienia</span>
+        </button>
+      </nav>
+    </aside>
+
+    <main id="content">
+      <!-- Widoki renderowane przez JS -->
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal">
+      <button id="modal-close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="lang.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
